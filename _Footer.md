@@ -1,0 +1,9 @@
+![image](https://github.com/user-attachments/assets/83facd40-e6d1-4839-99f1-293b5ec690e6)
+バッチファイルなのでダウンロードがMicrosoft Edgeによってブロックされる可能性があります。
+その場合は
+![image](https://github.com/user-attachments/assets/2de4efee-cb60-488b-a9c0-ada1f1c30d36)
+このようにすればダウンロードができるはずです。
+![image](https://github.com/user-attachments/assets/8fbff10e-5b10-401a-b91d-e87e4db4d19d)
+この画面に飛ばされた場合は
+詳細表示をして、以下の保持するキーを押してください。
+![image](https://github.com/user-attachments/assets/49b7ebc3-8c54-4470-b7e6-dbfdd67cab32)
