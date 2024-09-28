@@ -1,5 +1,6 @@
+# ダウンロードがブロックされた場合
 ![image](https://github.com/user-attachments/assets/83facd40-e6d1-4839-99f1-293b5ec690e6)
-バッチファイルなのでダウンロードがMicrosoft Edgeによってブロックされる可能性があります。
+バッチファイルなのでダウンロードがMicrosoft EdgeやChromeによってブロックされる可能性があります。
 その場合は
 ![image](https://github.com/user-attachments/assets/2de4efee-cb60-488b-a9c0-ada1f1c30d36)
 このようにすればダウンロードができるはずです。
